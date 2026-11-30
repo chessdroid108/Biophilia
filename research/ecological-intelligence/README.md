@@ -4,7 +4,7 @@
 
 - Investigation: Gemini Deep Research, Neon High, November 29, 2026.
 - Original report: [Biophilia Ecological Intelligence Modeling (Google Docs)](https://docs.google.com/document/d/1D-7G09sqSUjM5PiYDw4fqgA2O8f3FUqYp3PAejrcYsg/edit).
-- Native PDF export: `Biophilia Ecological Intelligence Modeling.pdf` (96 pages, 4,817,965 bytes; SHA-256 `b3e019a8d425ac5e84c9cf0e9a9466c69b3f2aa72f955afb84fc694996a7c62d`). PDF exported successfully, but binary upload failed; PDF not yet present in this repository.
+- Native PDF export: [Biophilia Ecological Intelligence Modeling.pdf](Biophilia%20Ecological%20Intelligence%20Modeling.pdf) (96 pages, 4,817,965 bytes; SHA-256 `b3e019a8d425ac5e84c9cf0e9a9466c69b3f2aa72f955afb84fc694996a7c62d`, independently verified against the archived PDF).
 - Status: initial literature research and hypothesis discovery complete; computational and field validation pending.
 
 ## Reliability register
