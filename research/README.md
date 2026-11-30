@@ -9,7 +9,7 @@ Status as of 2026-11-29 (New Jersey local date). Preserve original reports uncha
 | Low-cost Full Wildlife Probe engineering | Initial research complete; prototype validation pending | [Report](wildlife-probe-engineering/README.md) |
 | Wildlife AI and PCB co-design | Report received; model and hardware validation pending | [Report](wildlife-ai-pcb-codesign/README.md) |
 | Ecological Intelligence | Initial research complete; original simulation code unavailable; independent validation pending | [Original PDF and reliability register](ecological-intelligence/README.md) |
-| Product research and development | Deep Research investigation pending | No final report yet |
+| Product research and development | Initial Deep Research complete; stakeholder validation and detailed design pending | [Original Markdown export and reliability register](product-development/README.md) |
 | Environmental economics, mechanism design and decentralized finance | Research assignment prepared | No final report yet |
 | Radical hardware cost reduction | New research assignment prepared | No final report yet |
 | Flagship interventions and community deployment | Planning/field validation pending | No final report yet |
