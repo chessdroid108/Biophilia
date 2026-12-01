@@ -25,3 +25,7 @@ The research agent explicitly disclosed inability to access the canonical projec
 ## Next steps
 
 Integrate useful findings with environmental economics and cost engineering; conduct actual resident/host/partner discovery; verify consequential claims against primary sources; choose coherent field campaigns; develop detailed product requirements with an independently browsable human-authored library and linked regional organism profiles. Preserve the original report without silently rewriting errors.
+
+## 30 November cross-report correction
+
+Finance investigation identifies WeatherXM partner as commercially motivated and highlights institutional deployment failures too; do not infer that mission alignment caused retention. Maintenance capacity and sustained reason to maintain are both needed. The flagship innovation strategy now prioritizes an independently compelling original intervention, with product and finance enabling adoption/verification. No fixed campaign or final UI; five-lens profile remains candidate. PDF still pending binary transfer; see [inventory](../ARTIFACTS.md).

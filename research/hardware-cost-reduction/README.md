@@ -1,0 +1,15 @@
+# Radical hardware cost reduction and OEM sourcing
+
+## Original reports
+
+1. [Direct GPT investigation](01-direct-gpt-investigation.txt): original pasted response, 60,668 bytes, SHA-256 df5fc87b22b7a817cc3d874dedf613ae38c92dce78726c1d4af1d8a9f828deeb. Some citation links lost in paste; Python reproduction excerpt incomplete. Retain as useful leads, not a complete reproducible package. Two preceding zero-search GPT Deep Research reports rejected.
+2. [Claude OEM investigation](02-oem-camera-fwp-cost-reduction.md): 103,522 bytes, SHA-256 cc244954da9922ed58b6822b16da8a32e6f99f36d28aee7d8d032e5d11c84ddf. Original accompanying ZIP listed in [artifact inventory](../ARTIFACTS.md).
+
+## Reliability and decisions
+
+- Direct GPT modeled OEM camera $133.26 installed at 40 units assuming a $35 integrated assembly (not sourced); P4 $155.94, Pico Max $180.22, Zero $207.36. Camera ceilings $8.80/$28.49/$48.18 at $100/$125/$150 conditional on $63.12 other hardware and landing assumptions. No compliant quoted assembly; $100 stretch/$125 preferred/$150 provisional fallback remain goals, not achievable costs.
+- Claude surveyed real camera ecosystems. Thinkcore TC-RV1106 38-board and Vencreat quote-only leads; Tapo C500 as mechanical donor, SG2002 LicheeRV Nano-W plus GC4653 promising but 2024 launch price and present availability unverified. Pico Zero cannot use MIS5001/SC3336; IMX415 compatible, current pricing needs reconfirmation. RV1106 ISP/NPU concurrency issue #544 is a community report, not a universal defect; bench test exact boards.
+- Normalized 40-unit installed model: Tapo donor + SG2002 $211.13 ($172.67 lean), OEM RV1106 $227.79 ($185.58), self-build SG2002 $233.58 ($190.98), P4 $234.86 ($192.12), RV1106 Max $288.30 ($242.32). Previous standard ~$282 when normalized, incompatible Zero configuration must be corrected. Cost model, optics/workload, peripheral and shopping outputs reproduced in prior audit. Zero of 5,000 draws below $150 for full-function modeled candidates is NOT a fundamental cost bound. No physical validation.
+- Investigate smaller storage/write-minimization before treating $25 microSD as necessary; tariffs, shipping, yield and spares conditional. Verify classification and actual landed quotes. Donor enclosure fit, sealing, radio authorization, cold performance and motors are untested. Narrow lens improves pixel coverage but reduces instantaneous coverage, focus range and revisit probability.
+- Proposed $971 samples + $2,295 reference instruments + $150–300 OEM samples not authorized. Prior audit recommends initial ~$300–450 focused samples and borrowing/reference partnership, subject to actual quotes. No supplier contacted or order placed. Stop commissioning broad cost surveys; resolve uncertainties via procurement and physical tests. Mid-December decision gate proposed; no fallback verified until supply and concurrent workload are proven.
+- Retain all required functionality and temperature integrity; no reduced-functionality camera as-is should be called an FWP.

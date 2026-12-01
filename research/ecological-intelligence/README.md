@@ -34,3 +34,7 @@ The original report is preserved as research, not a finalized specification. A s
 ## Next steps
 
 Retain the useful literature synthesis; complete remaining product and economics research, then independently implement and validate high-value computational experiments and actual geospatial ingestion. Select coherent flagship interventions based on verified local need and practical deployment constraints. Preserve executable scripts, assumptions, seeds, dependency versions and raw results in future investigations.
+
+## 30 November implementation checkpoint
+
+[Standalone implementation handoff](implementation-handoff.md) prepared for Claude website Research. Start with real central NJ dataset acquisition and property profiling, extend to environmental prediction, connectivity, sensor placement, effort-aware biodiversity and joint intervention optimization. Reconstruct selected six experiments honestly rather than reproduce unverifiable numbers. Reuse [finance](../environmental-finance/README.md) code and evaluate published-tier adaptive mechanisms on real geography with clearly labeled simulated responses. [Shared contract](../shared-interoperability-contract-v0.1.md) provisional. No implementation results received.

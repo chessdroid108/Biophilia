@@ -12,3 +12,7 @@ The report contains embedded-model conversion experiments and synthetic evidence
 - Intended path: `artifacts/wildlife-ai-pcb-codesign-code.zip`.
 - SHA-256: `e8200ad839b4d3fbed3e5f883d0e3cc9d343bb34d1d6040bfe99c1afe368041f`.
 - Status: available as a project attachment; **not yet committed**. Inspect bundled model weights and third-party assets for redistribution rights before public upload.
+
+## 30 November implementation checkpoint
+
+[Standalone implementation handoff](implementation-handoff.md) prepared for Claude website Research, with [shared provisional contract](../shared-interoperability-contract-v0.1.md). Develop regional taxonomy, licensed media manifests, group-held-out data splits, visual and independently useful acoustic pipelines, strong adapted baselines, calibration/abstention, association-aware fusion, effort logs and edge export. Reuse existing conversion/benchmark tools. No final trained models or physical benchmarks established. Edge platform remains open; external GPU may be necessary. Report actual execution separately from code written. Original ZIP pending; see [artifact inventory](../ARTIFACTS.md).

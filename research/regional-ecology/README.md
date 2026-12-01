@@ -1,0 +1,5 @@
+# Regional ecology and environmental needs
+
+[Research handoff](research-handoff.md) is the exact standalone file prepared for Neon. Status: assignment prepared, report and structured data pending. No local field research or dataset acquisition established by the handoff.
+
+Central NJ (Plainsboro, West Windsor, Princeton and surrounding watersheds): habitats, historical change, organism ecology, functional groups, food webs, phenology, ecological pressures, regional needs and available datasets. Aim for curated 150–300 taxa/group entries, 35–60 detailed dossiers, 8–12 needs briefs where justified; quality over quotas. Deliver source-linked taxa, interaction, habitat, phenology, local-needs, dataset and sources tables and transfer notes for wildlife AI and EI. Distinguish local evidence from regional extrapolation, missing evidence from absence, and documented interaction from inferred relationship. Support the human-authored substantive ecological library, not replacement of the author's writing. A reference database may later support a knowledge graph. Gemini cannot access GitHub; supply the selective attachment package.
