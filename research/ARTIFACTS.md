@@ -10,7 +10,7 @@ All listed original files exist in the project attachment inventory, with local 
 | wildlife-probe-engineering/artifacts/low-cost-fwp-code.zip | Committed unmodified (includes public NASA POWER inputs for 40.5 N, 74.45 W) | 1832160 | 8fe0e023cff944089f79110ff35fa2d24c7ddb1b2eb41e64cf1b09ac1c87750d |
 | wildlife-ai-pcb-codesign/artifacts/wildlife-ai-pcb-codesign-code-approved-no-weights.zip | Committed approved derivative (excludes 14 compiled `.rknn` model weight files; adds `DERIVATIVE_NOTICE.md`) | 2293152 | 8530863296ab9c302f2bc89a5fa70c3ee8a582858abc02086343c2dee59aae66 |
 | hardware-cost-reduction/artifacts/oem-fwp-artifacts-approved-no-raw-html.zip | Committed approved derivative (excludes 58 raw supplier HTML/JS/challenge snapshots; adds `DERIVATIVE_NOTICE.md`) | 699458 | bd03f085a98ad139bd6fcde03b302a8c6ec95f1608ed2f3af7037799f80829bc |
-| environmental-finance/artifacts/environmental-finance-code.zip | Committed unmodified | 14995165 | e2f3635a83ccad043f0b205887ca5ce876b693bc63d52 |
+| environmental-finance/artifacts/environmental-finance-code.zip | Committed unmodified | 14995165 | e2f3635a83ccad043f0b320423b6c9ef05be094205887ca5ce876b693bc63d52 |
 | product-development/Biophilia Product Differentiation Strategy.pdf | Committed unmodified | 4045625 | e21830ba0aa2b20a8b0c25d467fc31d5731e39de7420f22c3500294c4e03747b |
 
 ## Privately retained originals excluded from public Git
