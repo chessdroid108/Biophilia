@@ -4,7 +4,7 @@
 
 - Original Gemini Neon High Deep Research report: [Google Docs](https://docs.google.com/document/d/1l4ly2YyKtj3d3dHpENs-mOr8e_ZJ7GJFDKnupbxGkOc/edit?tab=t.0).
 - [Native Google Docs Markdown export](01-product-differentiation-strategy.md), 1,056,011 bytes, SHA-256 `ee17b494ba8f7b41f8608a127bbdc3b7de60aecd94c6932573189c4abdb7ef97`. Archived unchanged from the native export; original document remains authoritative for formatting.
-- Native PDF export: `Biophilia Product Differentiation Strategy.pdf`, 68 pages, 4,045,625 bytes, SHA-256 `e21830ba0aa2b20a8b0c25d467fc31d5731e39de7420f22c3500294c4e03747b`. Exported successfully, but binary connector upload failed. Intended path: `Biophilia Product Differentiation Strategy.pdf` in this directory. PDF is not yet in Git.
+- Native PDF export: [Biophilia Product Differentiation Strategy.pdf](Biophilia%20Product%20Differentiation%20Strategy.pdf), 68 pages, 4,045,625 bytes, SHA-256 `e21830ba0aa2b20a8b0c25d467fc31d5731e39de7420f22c3500294c4e03747b`. **Committed unmodified** in this directory.
 - Status: initial product literature and prior-art investigation complete; direct stakeholder research, detailed product specification and actual implementation pending. Earlier uncited standard-chat response is not the research deliverable.
 
 ## High-value findings and reliability register
@@ -28,4 +28,4 @@ Integrate useful findings with environmental economics and cost engineering; con
 
 ## 30 November cross-report correction
 
-Finance investigation identifies WeatherXM partner as commercially motivated and highlights institutional deployment failures too; do not infer that mission alignment caused retention. Maintenance capacity and sustained reason to maintain are both needed. The flagship innovation strategy now prioritizes an independently compelling original intervention, with product and finance enabling adoption/verification. No fixed campaign or final UI; five-lens profile remains candidate. PDF still pending binary transfer; see [inventory](../ARTIFACTS.md).
+Finance investigation identifies WeatherXM partner as commercially motivated and highlights institutional deployment failures too; do not infer that mission alignment caused retention. Maintenance capacity and sustained reason to maintain are both needed. The flagship innovation strategy now prioritizes an independently compelling original intervention, with product and finance enabling adoption/verification. No fixed campaign or final UI; five-lens profile remains candidate. Native PDF export committed; see [inventory](../ARTIFACTS.md).

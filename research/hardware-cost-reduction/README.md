@@ -3,7 +3,7 @@
 ## Original reports
 
 1. [Direct GPT investigation](01-direct-gpt-investigation.txt): original pasted response, 60,668 bytes, SHA-256 df5fc87b22b7a817cc3d874dedf613ae38c92dce78726c1d4af1d8a9f828deeb. Some citation links lost in paste; Python reproduction excerpt incomplete. Retain as useful leads, not a complete reproducible package. Two preceding zero-search GPT Deep Research reports rejected.
-2. [Claude OEM investigation](02-oem-camera-fwp-cost-reduction.md): 103,522 bytes, SHA-256 cc244954da9922ed58b6822b16da8a32e6f99f36d28aee7d8d032e5d11c84ddf. Original accompanying ZIP listed in [artifact inventory](../ARTIFACTS.md).
+2. [Claude OEM investigation](02-oem-camera-fwp-cost-reduction.md): 103,522 bytes, SHA-256 cc244954da9922ed58b6822b16da8a32e6f99f36d28aee7d8d032e5d11c84ddf. Approved derivative archive committed at [artifacts/oem-fwp-artifacts-approved-no-raw-html.zip](artifacts/oem-fwp-artifacts-approved-no-raw-html.zip) (699,458 bytes, SHA-256 `bd03f085a98ad139bd6fcde03b302a8c6ec95f1608ed2f3af7037799f80829bc`), excluding 58 raw commercial supplier HTML/JS/challenge snapshots (`artifacts/cost_model/raw_price_checks/*` and `artifacts/environmental_peripheral/raw/lcsc/*.html`); original `biophilia_oem_fwp_artifacts.zip` (2,401,064 bytes, SHA-256 `4991334f55c1096b93470031e52d4f6ad3a818f0ae9c186441e9ed0194469472`) retained privately. See [artifact inventory](../ARTIFACTS.md).
 
 ## Reliability and decisions
 

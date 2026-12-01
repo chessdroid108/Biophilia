@@ -9,10 +9,10 @@ Useful findings include optical pixel-size limits, low-cost embedded compute can
 ## Computational artifacts
 
 - Original: `Low cost Full Wildlife Probe engineering code.zip` (1,832,160 bytes).
-- Intended path: `artifacts/low-cost-fwp-code.zip`.
+- Committed path: [artifacts/low-cost-fwp-code.zip](artifacts/low-cost-fwp-code.zip).
 - SHA-256: `8fe0e023cff944089f79110ff35fa2d24c7ddb1b2eb41e64cf1b09ac1c87750d`.
-- Status: available as a project attachment; **not yet committed**.
+- Status: **committed unmodified** (verified against SHA-256). Includes public NASA POWER meteorological/solar inputs for the generic New Brunswick, NJ grid point (`40.5 N, 74.45 W`).
 
 ## 30 November checkpoint
 
-See [hardware cost reduction](../hardware-cost-reduction/README.md) for direct GPT and OEM findings, compatibility corrections, supply risks and normalized cost models. Prior designs remain unvalidated and not production freezes. Focus on actual prototype testing and supplier quotes; original code archive pending.
+See [hardware cost reduction](../hardware-cost-reduction/README.md) for direct GPT and OEM findings, compatibility corrections, supply risks and normalized cost models. Prior designs remain unvalidated and not production freezes. Focus on actual prototype testing and supplier quotes; code archive committed.

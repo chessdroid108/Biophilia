@@ -1,6 +1,6 @@
 # Environmental finance and mechanism design
 
-[Original Claude report](01-environmental-finance-mechanism-design.md), 143,606 bytes, SHA-256 d2c9fbe8f0c810be2ea3c83fbe90a03f7048f82d2a962646f6f4de98edd6dff2. Computational ZIP is retained locally, pending transfer; see [artifact inventory](../ARTIFACTS.md).
+[Original Claude report](01-environmental-finance-mechanism-design.md), 143,606 bytes, SHA-256 d2c9fbe8f0c810be2ea3c83fbe90a03f7048f82d2a962646f6f4de98edd6dff2. Computational ZIP committed unmodified at [artifacts/environmental-finance-code.zip](artifacts/environmental-finance-code.zip) (14,995,165 bytes, SHA-256 `e2f3635a83ccad043f0b205887ca5ce876b693bc63d52`); see [artifact inventory](../ARTIFACTS.md).
 
 ## Evidence and audit
 

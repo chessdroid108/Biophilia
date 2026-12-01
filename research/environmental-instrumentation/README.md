@@ -14,6 +14,6 @@ Radiation shielding, thermal isolation, ventilation, calibration and siting domi
 ## Computational artifacts
 
 - Original: `Biophilia low cost instrumentation development code.zip` (8,010,993 bytes).
-- Intended path: `artifacts/low-cost-instrumentation-code.zip`.
+- Committed path: [artifacts/low-cost-instrumentation-code.zip](artifacts/low-cost-instrumentation-code.zip).
 - SHA-256: `c77fb955f106337880844ecccab7cdc65a752732dc2e50c3dabb656df2d75a74`.
-- Status: available as a project attachment; **not yet committed**. Original ZIP for report 1 is not present in the available inventory.
+- Status: **committed unmodified** (verified against SHA-256). Includes public meteorological/energy reference datasets for the New Brunswick, NJ grid point (`40.5 N, 74.45 W`): NASA POWER, US EIA Electric Power Monthly, and European Commission JRC PVGIS-ERA5 (source attribution required on reuse). Original ZIP for report 1 is not present in the available inventory.
